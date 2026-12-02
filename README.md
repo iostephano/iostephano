@@ -13,10 +13,10 @@ Hoy dedico mi laboratorio personal, **8+Core**, a una pregunta concreta: cómo c
 
 | Periodo | Rol | Dónde |
 |---|---|---|
-| 2026 – hoy | Líder Técnico iOS · AI Engineer | 8+Core, laboratorio personal (Lima) |
+| 2026 – hoy | Senior iOS Developer · AI Engineer | 8+Core, laboratorio personal (Lima) |
 | 2025 – 2026 | Líder Técnico iOS | Satispay, FinTech de pagos digitales (Turín) |
 | 2022 – 2025 | Líder Técnico iOS | Hays, consultoría para Allianz, Luxottica y Leonardo (Turín) |
-| 2020 – 2022 | Desarrollador iOS Senior | Iriscube Reply, banca digital para Intesa Sanpaolo, Nexi y BPER Banca (Turín) |
+| 2020 – 2022 | Senior iOS Developer | Iriscube Reply, banca digital para Intesa Sanpaolo, Nexi y BPER Banca (Turín) |
 | 2019 | Desarrollador iOS | bitApp, app de transporte AeroBus (Bolonia) |
 
 Me formé en la **Apple Developer Academy** de la Università degli Studi di Napoli Federico II (2018–2019). Antes de dedicarme al desarrollo, pasé nueve años en Nokia Perú en ventas, análisis comercial y liderazgo de equipos de campo; ahí empecé a estudiar por mi cuenta cómo se construían las apps de Symbian.
